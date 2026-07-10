@@ -1,0 +1,308 @@
+/*Reset básico-todos os elementos*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/*Configurações gerais da página*/
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    color: #333333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+
+/*Cabeçalho das páginas*/
+header {
+    background-color: #ffffff;
+    max-width: 1100px;
+    margin: 0 auto 20px auto;
+    padding: 20px;
+    border: 1px solid #cccccc;
+}
+
+
+/*Barra de navegação*/
+nav {
+    background-color: #003366;
+    padding: 12px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+
+/*Links do menu*/
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    margin: 0 15px;
+    padding: 6px 4px;
+}
+
+
+/*Efeito ao passar o mouse sobre os links*/
+nav a:hover {
+    text-decoration: underline;
+}
+
+
+/*Identificação da página atual no menu*/
+nav a.ativo {
+    border-bottom: 2px solid #ffffff;
+}
+
+
+/*Nome principal apresentado no cabeçalho*/
+header h1 {
+    color: #003366;
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+
+/*Texto abaixo do nome*/
+header p {
+    text-align: center;
+    color: #555555;
+    margin-bottom: 0;
+}
+
+
+/*Conteúdo principal das páginas*/
+main {
+    background-color: #ffffff;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 30px;
+    border: 1px solid #cccccc;
+}
+
+
+/*Títulos principais das páginas*/
+main h1 {
+    color: #003366;
+    margin-bottom: 20px;
+}
+
+
+/* Títulos das seções */
+main h2 {
+    color: #003366;
+    margin-top: 25px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #cccccc;
+    padding-bottom: 5px;
+}
+
+
+/*Títulos menores*/
+main h3 {
+    color: #244f73;
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+
+
+/*Parágrafos*/
+p {
+    margin-bottom: 15px;
+}
+
+
+/*Parágrafos dentro do conteúdo principal*/
+main p {
+    text-align: justify;
+}
+
+
+/*Listas utilizadas em Formação e Competências*/
+ul {
+    margin: 10px 0 20px 25px;
+}
+
+
+/*Itens das listas*/
+li {
+    margin-bottom: 8px;
+}
+
+
+/*Links utilizados no conteúdo das páginas*/
+main a {
+    color: #003366;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+/*Efeito dos links do conteúdo*/
+main a:hover {
+    text-decoration: underline;
+}
+
+
+/*Seções internas da página*/
+section {
+    margin-bottom: 25px;
+}
+
+
+/*Blocos dos projetos do portfólio*/
+.projeto {
+    background-color: #f8f8f8;
+    border-left: 4px solid #003366;
+    padding: 18px;
+    margin-bottom: 20px;
+}
+
+
+/*Título de cada projeto*/
+.projeto h2,
+.projeto h3 {
+    margin-top: 0;
+}
+
+
+/*Formulário de contato*/
+form {
+    max-width: 700px;
+    margin-top: 20px;
+}
+
+
+/*Rótulos dos campos*/
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+
+/*Campos de nome, e-mail e mensagem*/
+input,
+textarea {
+    width: 100%;
+    padding: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    border: 1px solid #999999;
+}
+
+
+/*Campo da mensagem*/
+textarea {
+    min-height: 140px;
+    resize: vertical;
+}
+
+
+/*Destaque quando o usuário selecionar um campo*/
+input:focus,
+textarea:focus {
+    outline: 2px solid #4d789e;
+    border-color: #003366;
+}
+
+
+/*Botão do formulário*/
+button {
+    background-color: #003366;
+    color: #ffffff;
+    border: none;
+    padding: 12px 24px;
+    margin-top: 18px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+/*Efeito ao passar o mouse sobre o botão*/
+button:hover {
+    background-color: #244f73;
+}
+
+
+/*Mensagem apresentada pelo JavaScript*/
+#mensagem-status {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+
+/* Mensagem de sucesso */
+.sucesso {
+    color: #176b2c;
+}
+
+
+/* Mensagem de erro */
+.erro {
+    color: #a00000;
+}
+
+
+/* Rodapé das páginas */
+footer {
+    max-width: 1100px;
+    margin: 20px auto 0 auto;
+    padding: 15px;
+    text-align: center;
+    color: #555555;
+    font-size: 14px;
+}
+
+/*AJUSTES PARA CELULARES E TELAS MENORES*/
+
+@media (max-width: 700px) {
+
+    body {
+        padding: 10px;
+    }
+
+    header {
+        padding: 15px;
+    }
+
+    nav {
+        padding: 8px;
+    }
+
+    nav a {
+        display: block;
+        margin: 5px 0;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    main {
+        padding: 20px;
+    }
+
+    main h1 {
+        font-size: 26px;
+    }
+
+    main h2 {
+        font-size: 21px;
+    }
+
+    main p {
+        text-align: left;
+    }
+
+    button {
+        width: 100%;
+    }
+}
+
